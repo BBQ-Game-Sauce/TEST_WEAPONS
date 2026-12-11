@@ -38,8 +38,8 @@ SWEP.DisableChambering 				= true
 
 SWEP.Primary.ClipSize				= 50
 SWEP.Primary.DefaultClip 			= 0
-SWEP.Primary.RPM					= 220
-SWEP.Primary.RPM_Burst				= 220
+SWEP.Primary.RPM					= 200
+SWEP.Primary.RPM_Burst				= 200
 SWEP.Primary.Ammo					= "ar2"
 SWEP.Primary.AmmoConsumption 		= 1
 SWEP.Primary.Range 					= 35000
@@ -51,7 +51,7 @@ SWEP.Primary.BurstDelay				= 0.2
 SWEP.Primary.Sound 					= Sound( "weapons/t21/t21_fire.ogg" )
 SWEP.Primary.ReloadSound 			= Sound( "cw/wpn_republic_lg_clipin.wav" )
 SWEP.Primary.PenetrationMultiplier 	= 0.5
-SWEP.Primary.Damage					= 68
+SWEP.Primary.Damage					= 84
 SWEP.Primary.HullSize 				= 0
 
 SWEP.FireModes = {
