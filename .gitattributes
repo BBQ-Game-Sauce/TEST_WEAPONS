@@ -1,0 +1,22 @@
+* text=auto
+
+# Source engine binaries - never touch these
+*.vtf   binary
+*.mdl   binary
+*.vvd   binary
+*.vtx   binary
+*.phy   binary
+*.ani   binary
+*.gma   binary
+*.wav   binary
+*.ogg   binary
+*.mp3   binary
+*.png   binary
+
+# Text that must keep LF so GMod's Lua and the material system stay happy
+*.lua   text eol=lf
+*.vmt   text eol=lf
+*.qc    text eol=lf
+*.smd   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf

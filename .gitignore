@@ -1,0 +1,15 @@
+# Packed output - rebuild it with gmad instead of committing it
+*.gma
+
+# Source art, if you ever drop working files in here
+*.psd
+*.blend
+*.blend[0-9]
+*.max
+
+# Editor and OS cruft
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*~

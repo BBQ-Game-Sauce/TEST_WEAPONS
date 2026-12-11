@@ -1,0 +1,12 @@
+{
+	"title":		"GCH T-21 Heavy Blaster (standalone)",
+	"type":			"weapon",
+	"tags":			[ "roleplay", "realism" ],
+	"ignore":
+	[
+		"*.psd",
+		"*.vcproj",
+		"*.svn*",
+		"README.md"
+	]
+}
