@@ -36,10 +36,10 @@ SWEP.DefaultFireMode 				= "auto"
 SWEP.FireModeName 					= nil
 SWEP.DisableChambering 				= true
 
-SWEP.Primary.ClipSize				= 35
+SWEP.Primary.ClipSize				= 50
 SWEP.Primary.DefaultClip 			= 0
-SWEP.Primary.RPM					= 180
-SWEP.Primary.RPM_Burst				= 180
+SWEP.Primary.RPM					= 220
+SWEP.Primary.RPM_Burst				= 220
 SWEP.Primary.Ammo					= "ar2"
 SWEP.Primary.AmmoConsumption 		= 1
 SWEP.Primary.Range 					= 35000
